@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found</title>
+<script>
+const routes = {"about.html":"about","portfolio.html":"portfolio","collections/competition.html":"competition","collections/explorations.html":"explorations","collections/industry.html":"industry","projects/arm.html":"arm","projects/continuum.html":"continuum","projects/cvt.html":"cvt","projects/hand.html":"hand","projects/wrist.html":"wrist"};
+const path = location.pathname.replace(/^\/+/, "");
+if (Object.hasOwn(routes, path)) location.replace("/#" + routes[path]);
+</script>
+</head>
+<body>
+<h1>Page not found</h1>
+<p><a href="/">Return to portfolio</a></p>
+</body>
+</html>
